@@ -1,8 +1,9 @@
-// go:build linux
 package main
 
 import "fmt"
 
 func main() {
-	fmt.Println("This is Linux!")
+	movie_year := 1999
+	movie_title := "The Matrix"
+	fmt.Printf("In %v, %s was released.\n", movie_year, movie_title)
 }
